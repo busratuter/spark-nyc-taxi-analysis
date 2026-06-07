@@ -1,0 +1,15 @@
+# Büyük veri dosyaları (NYC TLC'den indirilir — bkz. README)
+data/*.parquet
+data/*.csv
+!data/taxi_zone_lookup.csv
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# İşletim sistemi
+.DS_Store
+Thumbs.db

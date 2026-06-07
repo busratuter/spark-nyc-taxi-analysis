@@ -1,0 +1,5 @@
+prediction,adet,ort_mesafe,ort_sure_dk,ort_ucret,ort_hiz,segment
+0,262516,8.48,22.8,36.83,23.9,Uzun mesafe
+1,166914,18.03,43.6,71.67,26.9,Çok uzun/havalimanı
+2,1747780,1.34,8.2,9.82,10.2,Kısa şehir-içi
+3,693174,3.26,20.3,20.63,9.9,Orta mesafe

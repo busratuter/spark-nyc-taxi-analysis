@@ -1,0 +1,229 @@
+{
+  "spark_version": "4.1.2",
+  "rows_raw": 3066766,
+  "n_columns": 19,
+  "rows_clean": 2870384,
+  "rows_dropped": 196382,
+  "fare_mean": 18.49,
+  "fare_std": 16.72,
+  "peak_hour": 18,
+  "peak_trips": 202771,
+  "top_borough": "Manhattan",
+  "n_train": 2295741,
+  "n_test": 574643,
+  "features": [
+    "trip_distance",
+    "trip_duration_min",
+    "pickup_hour",
+    "passenger_count",
+    "is_weekend"
+  ],
+  "main_model": {
+    "model": "OLS (regParam=0)",
+    "rmse_train": 3.744,
+    "rmse_test": 3.793,
+    "mae_test": 1.284,
+    "r2_test": 0.9484
+  },
+  "intercept": 18.493,
+  "coefficients": {
+    "trip_distance": 13.246,
+    "trip_duration_min": 3.56,
+    "pickup_hour": -0.01,
+    "passenger_count": 0.047,
+    "is_weekend": -0.003
+  },
+  "gd_iterations": 13,
+  "gd_loss_start": 0.5,
+  "gd_loss_end": 0.0251,
+  "regularization": [
+    {
+      "model": "OLS",
+      "rmse_train": 3.744,
+      "rmse_test": 3.793,
+      "mae_test": 1.284,
+      "r2_test": 0.9484,
+      "regParam": 0.0,
+      "elasticNet": 0.0,
+      "nonzero_coefs": 5
+    },
+    {
+      "model": "Ridge (L2)",
+      "rmse_train": 3.757,
+      "rmse_test": 3.806,
+      "mae_test": 1.249,
+      "r2_test": 0.9481,
+      "regParam": 0.3,
+      "elasticNet": 0.0,
+      "nonzero_coefs": 5
+    },
+    {
+      "model": "Lasso (L1)",
+      "rmse_train": 3.758,
+      "rmse_test": 3.808,
+      "mae_test": 1.359,
+      "r2_test": 0.9481,
+      "regParam": 0.3,
+      "elasticNet": 1.0,
+      "nonzero_coefs": 2
+    },
+    {
+      "model": "ElasticNet",
+      "rmse_train": 3.754,
+      "rmse_test": 3.804,
+      "mae_test": 1.299,
+      "r2_test": 0.9482,
+      "regParam": 0.3,
+      "elasticNet": 0.5,
+      "nonzero_coefs": 2
+    }
+  ],
+  "bias_variance": [
+    {
+      "regParam": 0.0,
+      "rmse_train": 0.798,
+      "rmse_test": 7.525
+    },
+    {
+      "regParam": 0.001,
+      "rmse_train": 0.799,
+      "rmse_test": 7.462
+    },
+    {
+      "regParam": 0.01,
+      "rmse_train": 0.8,
+      "rmse_test": 7.283
+    },
+    {
+      "regParam": 0.05,
+      "rmse_train": 0.807,
+      "rmse_test": 6.978
+    },
+    {
+      "regParam": 0.2,
+      "rmse_train": 0.894,
+      "rmse_test": 6.279
+    },
+    {
+      "regParam": 1.0,
+      "rmse_train": 1.29,
+      "rmse_test": 6.165
+    },
+    {
+      "regParam": 5.0,
+      "rmse_train": 2.548,
+      "rmse_test": 7.325
+    },
+    {
+      "regParam": 20.0,
+      "rmse_train": 4.672,
+      "rmse_test": 8.892
+    }
+  ],
+  "bias_variance_best_regParam": 1.0,
+  "kmeans_elbow": [
+    {
+      "k": 2,
+      "wssse": 4586685.8,
+      "silhouette": 0.8595
+    },
+    {
+      "k": 3,
+      "wssse": 3336643.1,
+      "silhouette": 0.7534
+    },
+    {
+      "k": 4,
+      "wssse": 2604891.0,
+      "silhouette": 0.5861
+    },
+    {
+      "k": 5,
+      "wssse": 2643156.8,
+      "silhouette": 0.6401
+    },
+    {
+      "k": 6,
+      "wssse": 1995599.8,
+      "silhouette": 0.5556
+    },
+    {
+      "k": 7,
+      "wssse": 1861651.8,
+      "silhouette": 0.5707
+    }
+  ],
+  "kmeans_k": 4,
+  "kmeans_silhouette": 0.5861,
+  "kmeans_profiles": [
+    {
+      "prediction": 0,
+      "adet": 262516,
+      "ort_mesafe": 8.48,
+      "ort_sure_dk": 22.8,
+      "ort_ucret": 36.83,
+      "ort_hiz": 23.9,
+      "segment": "Uzun mesafe"
+    },
+    {
+      "prediction": 1,
+      "adet": 166914,
+      "ort_mesafe": 18.03,
+      "ort_sure_dk": 43.6,
+      "ort_ucret": 71.67,
+      "ort_hiz": 26.9,
+      "segment": "Çok uzun/havalimanı"
+    },
+    {
+      "prediction": 2,
+      "adet": 1747780,
+      "ort_mesafe": 1.34,
+      "ort_sure_dk": 8.2,
+      "ort_ucret": 9.82,
+      "ort_hiz": 10.2,
+      "segment": "Kısa şehir-içi"
+    },
+    {
+      "prediction": 3,
+      "adet": 693174,
+      "ort_mesafe": 3.26,
+      "ort_sure_dk": 20.3,
+      "ort_ucret": 20.63,
+      "ort_hiz": 9.9,
+      "segment": "Orta mesafe"
+    }
+  ],
+  "tip_n": 2341934,
+  "tip_threshold": 0.2,
+  "tip_high_rate": 0.755,
+  "decision_tree": {
+    "model": "Decision Tree",
+    "accuracy": 0.7549,
+    "auc": 0.5747,
+    "f1": 0.6499
+  },
+  "dt_importances": {
+    "Ücret": 0.9023,
+    "Saat": 0.0586,
+    "Mesafe": 0.0303,
+    "Süre(dk)": 0.0088,
+    "Yolcu": 0.0,
+    "Haftasonu": 0.0,
+    "Hız": 0.0
+  },
+  "random_forest": {
+    "model": "Random Forest",
+    "accuracy": 0.7561,
+    "auc": 0.6038,
+    "f1": 0.6528
+  },
+  "rf_importances": {
+    "Ücret": 0.4968,
+    "Mesafe": 0.2118,
+    "Süre(dk)": 0.1934,
+    "Saat": 0.062,
+    "Hız": 0.0306,
+    "Yolcu": 0.0034,
+    "Haftasonu": 0.0019
+  }
+}

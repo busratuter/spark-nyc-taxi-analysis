@@ -1,0 +1,5 @@
+model,rmse_train,rmse_test,mae_test,r2_test,regParam,elasticNet,nonzero_coefs
+OLS,3.744,3.793,1.284,0.9484,0.0,0.0,5
+Ridge (L2),3.757,3.806,1.249,0.9481,0.3,0.0,5
+Lasso (L1),3.758,3.808,1.359,0.9481,0.3,1.0,2
+ElasticNet,3.754,3.804,1.299,0.9482,0.3,0.5,2
